@@ -4,6 +4,8 @@ import Hero from '@/components/Hero';
 import About from '@/components/About';
 import Skills from '@/components/Skills';
 import CaseStudies from '@/components/CaseStudies';
+import Certifications from '@/components/Certifications';
+import Reflections from '@/components/Reflections';
 import Contact from '@/components/Contact';
 
 const Index = () => {
@@ -15,6 +17,8 @@ const Index = () => {
         <About />
         <Skills />
         <CaseStudies />
+        <Certifications />
+        <Reflections />
         <Contact />
       </main>
       
