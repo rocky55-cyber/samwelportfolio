@@ -136,7 +136,7 @@ const CaseStudies = () => {
                   <img
                     src={caseItem.image}
                     alt={caseItem.title}
-                    className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
+                    className="w-full h-full object-cover  transition-all duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent" />
                   
