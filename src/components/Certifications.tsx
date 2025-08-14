@@ -9,54 +9,14 @@ const Certifications = () => {
   const certifications = [
     {
       id: 1,
-      title: "RECOVER Initiative Certification",
-      issuer: "Veterinary Emergency and Critical Care Society",
-      date: "2023",
-      type: "Emergency Medicine",
-      description: "Advanced cardiac life support and emergency protocols for veterinary patients",
-      skills: ["CPR protocols", "Advanced airway management", "Emergency drug administration"],
+      title: "Bachelor of Veterinary Medicine (BVM)",
+      issuer: "Sokoine University of Agriculture, Morogoro, Tanzania",
+      date: "2024",
+      type: "veterinary Medicine",
+      description: "A comprehensive degree focused on animal health, disease diagnosis, treatment, and management across species like poultry, livestock, and wildlife. ",
+      skills: ["anatomy, pathology, surgery", " artificial insemination, poultry management and biosecurity", "Emergency drug administration"],
       image: "/placeholder.svg"
     },
-    {
-      id: 2,
-      title: "Advanced Diagnostic Imaging",
-      issuer: "American College of Veterinary Radiology",
-      date: "2022",
-      type: "Diagnostics",
-      description: "Comprehensive training in CT, MRI, and ultrasound interpretation",
-      skills: ["Cross-sectional anatomy", "Contrast protocols", "Image analysis"],
-      image: "/placeholder.svg"
-    },
-    {
-      id: 3,
-      title: "Veterinary Communication Excellence",
-      issuer: "International Association for Healthcare Communication",
-      date: "2023",
-      type: "Communication",
-      description: "Advanced client communication and grief counseling certification",
-      skills: ["Difficult conversations", "Empathetic communication", "Grief support"],
-      image: "/placeholder.svg"
-    },
-    {
-      id: 4,
-      title: "Surgical Excellence Program",
-      issuer: "American College of Veterinary Surgeons",
-      date: "2021",
-      type: "Surgery",
-      description: "Advanced surgical techniques and minimally invasive procedures",
-      skills: ["Laparoscopic surgery", "Orthopedic procedures", "Soft tissue surgery"],
-      image: "/placeholder.svg"
-    },
-    {
-      id: 5,
-      title: "Clinical Research Methods",
-      issuer: "Veterinary Clinical Research Society",
-      date: "2020",
-      type: "Research",
-      description: "Evidence-based medicine and clinical trial methodology",
-      skills: ["Study design", "Statistical analysis", "Scientific writing"],
-      image: "/placeholder.svg"
-    }
   ];
 
   const nextSlide = () => {

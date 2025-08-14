@@ -60,7 +60,7 @@ const About = () => {
               transition={{ duration: 0.8 }}
               className="relative"
             >
-              <div className="relative w-80 h-80 mx-auto lg:mx-0">
+              <div className="relative w-87 h-87 mx-auto lg:mx-0">
                 <motion.div
                   initial={{ scale: 0 }}
                   animate={isInView ? { scale: 1 } : { scale: 0 }}
@@ -69,8 +69,8 @@ const About = () => {
                 />
                 <motion.img
                   src={vetPortrait}
-                  alt="Dr. Alexandra Mitchell"
-                  className="relative z-10 w-full h-full rounded-full object-cover grayscale hover:grayscale-0 transition-all duration-500 shadow-strong"
+                  alt="Dr. Samwel J. Nyabasoba"
+                  className=" w-full h-full  object-cover transition-all duration-500 shadow-strong"
                   initial={{ scale: 1.1, opacity: 0 }}
                   animate={isInView ? { scale: 1, opacity: 1 } : { scale: 1.1, opacity: 0 }}
                   transition={{ duration: 1, ease: 'easeOut' }}
@@ -125,9 +125,10 @@ const About = () => {
                   transition={{ duration: 0.6, delay: 0.3 }}
                   className="animate-fade-in"
                 >
-                  With over a decade of dedicated service in veterinary medicine, I have 
-                  developed a deep passion for advancing animal healthcare through innovative 
-                  treatment approaches and compassionate care.
+                  Enthusiastic and results-driven veterinary professional with robust academic training
+                  and hands-on experience in poultry systems, animal health management, diagnostics, and surgical procedures.
+                  Currently serving as a veterinarian and broiler breeder supervisor at Backbone Tz Ltd.
+                  Adept in field installations, animal health consultancy, and high-level leadership.
                 </motion.p>
                 
                 <motion.p
@@ -136,9 +137,7 @@ const About = () => {
                   transition={{ duration: 0.6, delay: 0.4 }}
                   className="animate-fade-in"
                 >
-                  My expertise spans complex surgical procedures, emergency critical care, 
-                  and collaborative research initiatives that push the boundaries of what's 
-                  possible in veterinary science.
+                   Strong interpersonal and analytical skills with a commitment to continuous learning and excellence in veterinary practice.
                 </motion.p>
 
                 <motion.p
@@ -184,7 +183,8 @@ const About = () => {
                 education, and unwavering compassion."
               </blockquote>
               <footer className="mt-4 text-sm font-medium">
-                — Dr. Alexandra Mitchell
+                — Dr. Samwel J. Nyabasoba
+    
               </footer>
             </motion.div>
           </div>
@@ -195,3 +195,4 @@ const About = () => {
 };
 
 export default About;
+

@@ -51,7 +51,7 @@ const Navigation = () => {
           >
             <Heart className="w-8 h-8 text-primary" />
             <span className="text-xl font-semibold text-foreground">
-              Dr. Alexandra Mitchell
+              Dr. Samwel J. Nyabasoba
             </span>
           </motion.div>
 

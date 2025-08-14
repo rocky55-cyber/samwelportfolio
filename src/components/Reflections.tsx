@@ -10,72 +10,68 @@ const Reflections = () => {
   const reflections = [
     {
       id: 1,
-      title: "A Life-Changing Emergency: When Every Second Counted",
+      title: "Managing an Outbreak of Infectious Bronchitis in a Broiler Breeder Flock",
       category: "Emergency Care",
       excerpt: "The night that taught me the true meaning of veterinary emergency medicine...",
-      content: "It was 2 AM when the call came in. A golden retriever had been hit by a car, and the owners were rushing to our emergency clinic. When Max arrived, he was unconscious, his breathing shallow, and his pulse barely detectable. This was one of those moments that define why I became a veterinarian. Working alongside my incredible team, we initiated emergency protocols, stabilized his airway, and discovered internal bleeding that required immediate surgery. Four hours later, Max opened his eyes. The relief and joy on his family's faces reminded me that every difficult case, every sleepless night, and every challenging decision is worth it when we can give families more time with their beloved companions.",
+      content: " In December 2024, as a Veterinarian at Backbone Tz Ltd, I addressed a 3% daily mortality spike in a 5,000-bird broiler breeder flock showing respiratory symptoms.",
       lessons: [
-        "Emergency preparedness can mean the difference between life and death",
-        "Team coordination is crucial in critical situations",
-        "Sometimes the most rewarding cases are the most challenging ones"
+        "Rapid diagnosis, biosecurity, and staff training are critical for outbreak control"
       ],
-      impact: "This case reinforced my commitment to emergency medicine and led me to pursue additional RECOVER certification."
+      impact: "Confirmed Infectious Bronchitis Virus; reduced mortality to 0.8% in five days, contained the outbreak, but egg production dropped 12%."
     },
     {
       id: 2,
-      title: "The Gentle Giant: Compassionate End-of-Life Care",
+      title: "Surgical Intervention for a Ruptured Oviduct in a Broiler Breeder",
       category: "Compassionate Care",
       excerpt: "How a gentle Newfoundland taught me about dignity in final moments...",
-      content: "Bear was a 12-year-old Newfoundland who had been battling cancer for months. His family had fought alongside him through chemotherapy, radiation, and countless vet visits. When the time came to discuss end-of-life care, I saw the anguish in their eyes. This wasn't about medical facts or treatment options anymore – it was about love, dignity, and saying goodbye. We spent an hour together, not rushing, allowing them to share stories about Bear's life. When they made the difficult decision for euthanasia, we ensured Bear was comfortable, surrounded by his family, and passed peacefully in their arms. The gratitude they expressed taught me that sometimes our greatest skill as veterinarians isn't in healing, but in providing comfort and dignity when healing is no longer possible.",
+      content: "In June 2024, during my field attachment at Baklina Animal Care, I performed surgery on a broiler breeder hen with a ruptured oviduct causing abdominal swelling.",
       lessons: [
-        "Quality of life is as important as quantity",
-        "Listening is often more powerful than speaking",
-        "Compassionate end-of-life care is a privilege, not a burden"
+        " Quick decision-making and resource adaptation are vital in emergencies; preventive measures enhance flock health.",
+        
       ],
-      impact: "This experience led me to specialize in pet loss grief counseling and develop our clinic's compassionate care program."
+      impact: " The hen recovered, resumed laying eggs in three weeks, and farm adopted dietary changes, reducing oviduct issues by 10%."
     },
     {
       id: 3,
-      title: "The Diagnostic Mystery: When Textbooks Aren't Enough",
-      category: "Clinical Excellence",
-      excerpt: "A puzzling case that challenged everything I thought I knew...",
-      content: "Luna, a 5-year-old Border Collie, presented with symptoms that didn't fit any textbook description. She had been lethargic, losing weight, and showing neurological signs that seemed to come and go. Standard diagnostics were inconclusive. After weeks of investigation, multiple specialist consultations, and some creative thinking, we discovered a rare autoimmune condition affecting her nervous system. The diagnosis required thinking outside conventional approaches and collaborating with specialists across the country. Luna's recovery was gradual but complete, and she returned to her energetic, intelligent self. This case taught me that medicine is as much art as science, and that persistence, curiosity, and humility are essential tools in a veterinarian's toolkit.",
+      title: "Supervising Installation of Broiler Breeder Cages",
+      category: "Leadership",
+      excerpt: ": Planned installation, conducted quality checks, adjusted cage designs, and mitigated weather delays with indoor prioritization",
+      content: " In January 2025, as Farm Installation Supervisor at Backbone Tz Ltd, I led the setup of 500 broiler breeder cages, ensuring welfare and biosecurity compliance.",
       lessons: [
-        "Complex cases require patience and persistence",
-        "Collaboration with specialists enhances diagnostic capabilities",
-        "Never stop learning and questioning assumptions"
+        "Effective planning and communication ensure project success; welfare-focused infrastructure boosts flock performance.",
+        
       ],
-      impact: "This case inspired me to pursue additional training in neurology and contribute to research on rare autoimmune conditions in animals."
+      impact: "Completed on schedule, improved flock survival by 5%, and saved 8% on material costs through careful sourcing."
     }
   ];
 
   const journeyMilestones = [
     {
-      year: "2008",
+      year: "2016",
       title: "The Spark",
       description: "Volunteering at a local animal shelter, I witnessed the profound bond between humans and animals.",
       icon: Heart
     },
     {
-      year: "2012",
+      year: "2019",
       title: "Veterinary School",
       description: "Began my formal education, diving deep into anatomy, physiology, and the art of healing.",
       icon: BookOpen
     },
     {
-      year: "2016",
+      year: "2024",
       title: "First Patient",
       description: "Performing my first surgery as a new graduate - a mixture of terror and exhilaration.",
       icon: Lightbulb
     },
     {
-      year: "2020",
+      year: "2024",
       title: "Specialization",
       description: "Pursuing advanced training in emergency and critical care medicine.",
       icon: Heart
     },
     {
-      year: "2024",
+      year: "2025",
       title: "Continuous Growth",
       description: "Every day brings new challenges and opportunities to make a difference.",
       icon: Lightbulb

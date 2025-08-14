@@ -21,13 +21,14 @@ const Hero = () => {
         initial={{ scale: 1.1 }}
         animate={{ scale: 1 }}
         transition={{ duration: 1.5, ease: 'easeOut' }}
-        className="absolute inset-0 z-0"
+        className="absolute inset-0 z-0 h-full w-full"
       >
         <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/40 to-background/90 z-10" />
         <img
           src={heroImage}
           alt="Professional veterinarian examining patient"
-          className="w-full h-full object-cover grayscale"
+          className="absolute inset-0 w-full h-full object-cover"
+            
         />
       </motion.div>
 
@@ -58,7 +59,7 @@ const Hero = () => {
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 0.5 }}
           >
-            Veterinary Portfolio
+          
           </motion.h1>
         </motion.div>
 
@@ -69,7 +70,7 @@ const Hero = () => {
           className="mb-8"
         >
           <h2 className="text-2xl md:text-4xl text-muted-foreground mb-4">
-            Dr. Alexandra Mitchell, DVM
+            Dr. Samwel J. Nyabasoba, DVM
           </h2>
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
             Dedicated to advancing animal care through innovative treatments, 
@@ -98,8 +99,13 @@ const Hero = () => {
             size="xl"
             className="group"
           >
-            <Download className="w-5 h-5 mr-2 group-hover:scale-110 transition-transform" />
-            Download CV
+            <a
+              href="src/assets/SamwelNyabasobaCV.pdf"
+              download="SamwelNyabasobaCV.pdf"
+              className="btn btn-primary"
+            >
+              Download My CV
+            </a>
           </Button>
         </motion.div>
 

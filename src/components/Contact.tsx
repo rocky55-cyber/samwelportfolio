@@ -32,16 +32,21 @@ const Contact = () => {
     }));
   };
 
+  // Only one handleSubmit function, WhatsApp logic
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
-    
-    // Simulate form submission
-    await new Promise(resolve => setTimeout(resolve, 2000));
-    
+
+    // WhatsApp submission
+    const phoneNumber = '+255682573093'; // Replace with your WhatsApp number (country code + number, no + or spaces)
+    const message = encodeURIComponent(
+      `Hello, my name is ${formData.name} (${formData.email}) from ${formData.organization}. ${formData.message}`
+    );
+    window.open(`https://wa.me/${+255678649602}?text=${message}`, '_blank');
+
     setIsSubmitting(false);
     setIsSubmitted(true);
-    
+
     // Reset form after success
     setTimeout(() => {
       setIsSubmitted(false);
@@ -53,19 +58,19 @@ const Contact = () => {
     {
       icon: Mail,
       label: 'Email',
-      value: 'alexandra.mitchell@vetportfolio.com',
-      href: 'mailto:alexandra.mitchell@vetportfolio.com'
+      value: 'samweljulius2620@gmail.com',
+      href: 'mailto:samweljulius2620@gmail.com'
     },
     {
       icon: Phone,
       label: 'Phone',
-      value: '+1 (555) 123-4567',
-      href: 'tel:+15551234567'
+      value: '+255678649602',
+      href: 'tel:+255678649602'
     },
     {
       icon: MapPin,
       label: 'Location',
-      value: 'Advanced Veterinary Specialists\nNew York, NY',
+      value: 'KINONDONI, DSM',
       href: '#'
     }
   ];
@@ -74,21 +79,16 @@ const Contact = () => {
     {
       icon: Linkedin,
       label: 'LinkedIn',
-      href: 'https://linkedin.com/in/alexandra-mitchell-dvm',
+      href: 'https://linkedin.com/in/samwel-julius-nyabasoba',
       color: 'hover:text-blue-600'
     },
     {
       icon: Twitter,
       label: 'Twitter',
-      href: 'https://twitter.com/drmitchellvet',
+      href: 'https://twitter.com/samwelNyabasoba',
       color: 'hover:text-blue-400'
     },
-    {
-      icon: Heart,
-      label: 'Veterinary Blog',
-      href: '#',
-      color: 'hover:text-red-500'
-    }
+  
   ];
 
   // Floating particles animation

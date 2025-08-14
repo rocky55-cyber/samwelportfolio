@@ -218,7 +218,7 @@ const CaseStudies = () => {
                       <img
                         src={selectedCaseData.images[currentImage]}
                         alt={`${selectedCaseData.title} - Image ${currentImage + 1}`}
-                        className="w-full h-full object-cover grayscale"
+                        className="w-full h-full object-cover "
                       />
                       
                       {/* Image Navigation */}

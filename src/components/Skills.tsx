@@ -32,7 +32,7 @@ const Skills = () => {
         'Emergency surgical interventions',
         'Post-operative care and rehabilitation'
       ],
-      experience: '10+ years',
+      experience: '3+ years',
       certifications: ['ACVS Certification', 'Advanced Laparoscopy']
     },
     {
@@ -47,7 +47,7 @@ const Skills = () => {
         'Cardiac and respiratory evaluation',
         'Endoscopic procedures'
       ],
-      experience: '12+ years',
+      experience: '3+ years',
       certifications: ['Diagnostic Imaging Certified', 'Clinical Pathology']
     },
     {
@@ -62,7 +62,7 @@ const Skills = () => {
         'Pain management strategies',
         'Multi-organ system support'
       ],
-      experience: '8+ years',
+      experience: '3+ years',
       certifications: ['RECOVER Initiative', 'Critical Care Specialist']
     },
     {
@@ -77,7 +77,7 @@ const Skills = () => {
         'Grief support services',
         'Multi-cultural communication'
       ],
-      experience: '12+ years',
+      experience: '3+ years',
       certifications: ['Veterinary Communication Certified']
     },
     {
@@ -92,7 +92,7 @@ const Skills = () => {
         'Conference presentations',
         'Grant writing and funding'
       ],
-      experience: '6+ years',
+      experience: '3+ years',
       certifications: ['Research Methods Certified']
     },
     {
@@ -107,46 +107,41 @@ const Skills = () => {
         'Dental care procedures',
         'Geriatric health management'
       ],
-      experience: '12+ years',
+      experience: '3+ years',
       certifications: ['Preventive Medicine Specialist']
     }
   ];
 
   const timeline = [
     {
-      year: '2012',
-      title: 'Doctor of Veterinary Medicine',
-      institution: 'Cornell University College of Veterinary Medicine',
+      year: '2019-2024',
+      title: 'Completion of Bachelor of Veterinary Medicine',
+      institution: 'Sokoine University of Agriculture',
       type: 'education'
     },
     {
-      year: '2013-2014',
-      title: 'Small Animal Rotating Internship',
-      institution: 'Animal Medical Center, NYC',
+      year: 'April-july 2024',
+      title: 'Field Attachment at Baklina Animal Care',
+      institution: ' Baklina Animal Care in Morogoro',
       type: 'experience'
     },
     {
-      year: '2014-2017',
-      title: 'Surgery Residency',
-      institution: 'University of Pennsylvania',
+      year: 'November 2024',
+      title: 'Appointment as Veterinarian at Backbone Tz Ltd',
+      institution: 'Backbone Tz Ltd',
       type: 'experience'
     },
     {
-      year: '2017',
-      title: 'Board Certification in Surgery',
-      institution: 'American College of Veterinary Surgeons',
-      type: 'certification'
-    },
-    {
-      year: '2018-2021',
-      title: 'Senior Veterinary Surgeon',
-      institution: 'Metropolitan Animal Hospital',
+      year: 'From november 2024',
+      title: 'Leadership as Farm Installation Supervisor',
+
+      institution: 'Backbone Tz Ltd',
       type: 'experience'
     },
     {
-      year: '2021-Present',
-      title: 'Chief of Surgery & Research Director',
-      institution: 'Advanced Veterinary Specialists',
+      year: '2025-Present',
+      title: 'Broiler Breeder Rearing House Supervisor',
+      institution: 'Backbone Tz Ltd',
       type: 'experience'
     }
   ];
